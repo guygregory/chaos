@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaos 2026 - The Battle of Wizards</title>
+  <link rel="stylesheet" href="css/chaos2026.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <!-- HUD overlays -->
+  <div id="hud">
+    <div id="banner" class="hidden"></div>
+    <div id="message"></div>
+    <div id="flash" class="hidden"></div>
+    <div id="balance-meter" class="hidden">
+      <span class="law">LAW</span>
+      <div class="track"><div id="balance-needle"></div></div>
+      <span class="chaos">CHAOS</span>
+    </div>
+    <div id="turn-indicator" class="hidden"></div>
+    <div id="stat-card" class="hidden"></div>
+    <div id="action-bar" class="hidden"></div>
+  </div>
+
+  <!-- Full-screen panels (title / setup / spellbook / end) -->
+  <div id="overlay" class="hidden"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

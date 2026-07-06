@@ -2,12 +2,93 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>CHAOS - The Battle of Wizards</title>
+<title>CHAOS</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="css/chaos.css">
+<style>
+	:root {
+		color-scheme: dark;
+		--bg: #050608;
+		--panel: #11151b;
+		--text: #f3f0df;
+		--muted: #a9a18c;
+		--accent: #e2b84d;
+		--accent-strong: #ffe07a;
+		--border: #34301f;
+	}
+
+	* {
+		box-sizing: border-box;
+	}
+
+	body {
+		min-height: 100vh;
+		margin: 0;
+		display: grid;
+		place-items: center;
+		background:
+			radial-gradient(circle at 50% 10%, rgba(226, 184, 77, 0.12), transparent 34rem),
+			linear-gradient(180deg, #090b10 0%, var(--bg) 100%);
+		color: var(--text);
+		font-family: Georgia, "Times New Roman", serif;
+	}
+
+	main {
+		width: min(34rem, calc(100vw - 2rem));
+		padding: 2rem;
+		border: 1px solid var(--border);
+		border-radius: 8px;
+		background: color-mix(in srgb, var(--panel) 92%, transparent);
+		box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.45);
+		text-align: center;
+	}
+
+	h1 {
+		margin: 0;
+		color: var(--accent-strong);
+		font-size: clamp(2.5rem, 12vw, 5rem);
+		font-weight: 700;
+		letter-spacing: 0;
+		line-height: 0.9;
+	}
+
+	p {
+		margin: 0.75rem 0 1.75rem;
+		color: var(--muted);
+		font-size: 1rem;
+	}
+
+	nav {
+		display: grid;
+		gap: 0.75rem;
+	}
+
+	a {
+		display: block;
+		padding: 0.9rem 1rem;
+		border: 1px solid var(--border);
+		border-radius: 6px;
+		background: #17130a;
+		color: var(--text);
+		text-decoration: none;
+		font-size: 1.1rem;
+	}
+
+	a:hover,
+	a:focus-visible {
+		border-color: var(--accent);
+		color: var(--accent-strong);
+		outline: none;
+	}
+</style>
 </head>
 <body>
-<canvas id="screen" width="320" height="240"></canvas>
-<script type="module" src="js/main.js"></script>
+<main>
+	<h1>CHAOS</h1>
+	<p>The Battle of Wizards</p>
+	<nav aria-label="Choose a version">
+		<a href="classic.html">Play Classic Chaos</a>
+		<a href="2026/">Play Chaos 2026 Remastered</a>
+	</nav>
+</main>
 </body>
 </html>
